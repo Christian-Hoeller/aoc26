@@ -1,0 +1,3 @@
+node_modules/
+# AoC asks not to commit puzzle inputs
+src/**/input.txt
